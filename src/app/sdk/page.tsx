@@ -43,15 +43,12 @@ import PhotoSwipeLightbox from "photoswipe/lightbox";
 import "photoswipe/style.css";
 import Gallery from "./gallery";
 import NewsAndAnnouncements from "./newsAndAnnouncements";
+import { cacheLife } from 'next/cache';
 
 // @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
 // Remove this opt-out after verifying the segment passes validation without it.
 // See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
 export const instant = false;
-
-// NOTE: This is a clean, modern replica starter inspired by kanisius.sch.id's typical structure
-// without copying any proprietary content. Swap placeholder texts/images with real assets.
-// Tailwind is assumed available. All components live in one file for easy preview.
 
 const NavBar: React.FC = () => (
   <header className="sticky top-0 z-50 w-full border-b bg-white/80 backdrop-blur">
@@ -542,7 +539,7 @@ const Footer: React.FC = () => (
       </div>
     </div>
     <div className="border-t py-4 text-center text-xs text-muted-foreground">
-      © {new Date().getFullYear()} SDK Kedawung. All rights reserved.
+      © 2026 SDK Kedawung. All rights reserved.
     </div>
   </footer>
 );
@@ -582,7 +579,7 @@ export const metadata: Metadata = {
     images: ["/img/logo.png"],
   },
 };
-export default function KanisiusReplica() {
+export default function Page() {
   return (
     <main
       className="min-h-screen text-foreground"
