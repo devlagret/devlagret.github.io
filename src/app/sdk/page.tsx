@@ -43,6 +43,12 @@ import PhotoSwipeLightbox from "photoswipe/lightbox";
 import "photoswipe/style.css";
 import Gallery from "./gallery";
 import NewsAndAnnouncements from "./newsAndAnnouncements";
+
+// @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
+// Remove this opt-out after verifying the segment passes validation without it.
+// See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
+export const instant = false;
+
 // NOTE: This is a clean, modern replica starter inspired by kanisius.sch.id's typical structure
 // without copying any proprietary content. Swap placeholder texts/images with real assets.
 // Tailwind is assumed available. All components live in one file for easy preview.
