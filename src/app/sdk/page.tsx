@@ -45,11 +45,6 @@ import Gallery from "./gallery";
 import NewsAndAnnouncements from "./newsAndAnnouncements";
 import { cacheLife } from 'next/cache';
 
-// @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
-// Remove this opt-out after verifying the segment passes validation without it.
-// See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
-export const instant = false;
-
 const NavBar: React.FC = () => (
   <header className="sticky top-0 z-50 w-full border-b bg-white/80 backdrop-blur">
     <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:py-4">
